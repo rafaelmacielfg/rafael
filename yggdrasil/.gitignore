@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.pytest_cache/
+.mimir/
+yggdrasil_report.md
+yggdrasil_audit.jsonl
