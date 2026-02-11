@@ -1,0 +1,19 @@
+allowed_commands:
+  - "python -m pytest"
+  - "pytest"
+
+blocked_paths:
+  - ".git/"
+  - "node_modules/"
+  - "dist/"
+  - "build/"
+  - ".venv/"
+  - "__pycache__/"
+
+max_file_size_kb: 512
+max_diff_chars: 20000
+iteration_limit: 5
+command_timeout_sec: 60
+allow_delete: false
+safe_mode: true
+plugins: []
